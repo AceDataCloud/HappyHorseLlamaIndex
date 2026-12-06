@@ -1,12 +1,12 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling", "hatch-fancy-pypi-readme>=24,<26"]
 build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-tools-happyhorse-acedatacloud"
 version = "0.1.0"
 description = "HappyHorse by Ace Data Cloud: native LlamaIndex video generation and task retrieval tools"
-readme = "README.md"
+dynamic = ["readme"]
 requires-python = ">=3.10,<4"
 license = "MIT"
 authors = [{name = "Ace Data Cloud", email = "dev@acedata.cloud"}]
@@ -53,3 +53,19 @@ target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.hatch.metadata.hooks.fancy-pypi-readme]
+content-type = "text/markdown"
+fragments = [{ path = "README.md" }]
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(\]\(https://(?:platform|studio|docs)\.acedata\.cloud(?=[/?#)])(?!/(?:api|openapi)/)[^)\s#]*?[?&])utm_source=[^&#)\s]*(?:&utm_(?:source|medium|campaign|content|term)=[^&#)\s]*)*(?=[&#)])'
+replacement = '\1utm_source=pypi&utm_medium=referral&utm_campaign=evergreen'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(\]\(https://(?:platform|studio|docs)\.acedata\.cloud(?=[/?#)])(?!/(?:api|openapi)/)[^?#)\s]*)(?=\))'
+replacement = '\1?utm_source=pypi&utm_medium=referral&utm_campaign=evergreen'
+
+[[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
+pattern = '(\]\()(?!(?:[a-zA-Z][-+.a-zA-Z0-9]*:|[/#]))([^)\s]+)(?=\))'
+replacement = '\1https://github.com/AceDataCloud/HappyHorseLlamaIndex/blob/main/\2'

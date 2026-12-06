@@ -56,6 +56,10 @@ use `LlamaIndex HappyHorse`. These show generic Ace account setup, not this tool
 Set **`ACEDATACLOUD_API_TOKEN`** in the application environment, or pass `api_token`
 from a secret store. No key is included in the agent-visible tool schema.
 
+```bash
+export ACEDATACLOUD_API_TOKEN="YOUR_APPLICATION_API_KEY"
+```
+
 ```python
 from llama_index.tools.happyhorse_acedatacloud import HappyHorseToolSpec
 
