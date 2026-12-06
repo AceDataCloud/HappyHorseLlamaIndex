@@ -45,11 +45,9 @@ It does not modify the shared SDK/MCP repositories. [Official ToolSpec pattern](
    Create, return to the key list and copy only the raw token; do not include `Bearer `,
    spaces, quotes or redacted screenshot characters. `platform-...` management tokens do not work here.
 
-![Real Ace console: create an optional dedicated credential](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These real redacted images are reused from SunoDify's linked fixed commit,
-retrieved 2026-10-18. The old example name `Dify tutorial` is historical;
-use `LlamaIndex HappyHorse`. These show generic Ace account setup, not this tool running.
+This redacted image is reused from SunoDify's linked fixed commit,
+retrieved 2026-10-18.
+Use `LlamaIndex HappyHorse`. It shows generic Ace account setup, not this tool running.
 
 ## 3. Paste the key in the native configuration
 
