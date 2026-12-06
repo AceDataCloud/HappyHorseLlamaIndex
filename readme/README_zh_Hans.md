@@ -29,10 +29,7 @@ python -m pip install "llama-index-tools-happyhorse-acedatacloud==0.1.0"
 创建时按需设置有效期、用量与 Allowed APIs，至少包含 `/happyhorse/videos` 与 `/happyhorse/tasks`。
 创建后回列表复制 Token 本体，不加 Bearer/空格/引号；`platform-...` 管理令牌不能替代。
 
-![真实控制台：创建独立凭据](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-2026-10-18 复用固定 SunoDify 提交的真实通用账户截图，凭据已遮挡；旧图名 `Dify tutorial`
-在本集成改填 `LlamaIndex HappyHorse`。不是本包真实执行图，不把 Key 放进 prompt、日志或提交代码。
+2026-10-18 复用固定 SunoDify 提交的真实通用账户截图，凭据已遮挡。可将密钥命名为 `LlamaIndex HappyHorse`。不是本包真实执行图，不把 Key 放进 prompt、日志或提交代码。
 
 ## 3. 在本平台实际配置位置
 
